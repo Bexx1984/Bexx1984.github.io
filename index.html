@@ -60,7 +60,7 @@ nav .btn{min-height:40px;padding:8px 16px;font-size:14px}
 
 /* hero */
 .hero{position:relative;padding-block:clamp(36px,5vw,72px) clamp(40px,5vw,72px);background:radial-gradient(ellipse 70% 60% at 50% 75%,var(--bg3),var(--bg) 70%);overflow:hidden}
-.rings{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.rings{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;-webkit-mask-image:linear-gradient(transparent 42%,#000 66%);mask-image:linear-gradient(transparent 42%,#000 66%)}
 .rings circle{animation:pulse 6s ease-in-out infinite}
 @keyframes pulse{0%,100%{opacity:.3}50%{opacity:.65}}
 .top{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 56px;align-items:end;margin-bottom:28px}
@@ -84,7 +84,7 @@ h1 em{font-style:normal;color:var(--vio2)}
 .chip{font:500 14px Inter;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:10px 16px;min-height:44px;cursor:pointer}
 .chip:hover,.chip:focus-visible{border-color:var(--vio);outline:none}
 .chip b{color:var(--gold);font-weight:600;margin-right:6px;font-variant-numeric:tabular-nums}
-@media(max-width:820px){.top{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}}
+@media(max-width:820px){#reel{display:flex;flex-direction:column}.top{display:contents}.tabs{margin-top:26px}.facts{order:1;align-self:stretch;margin-top:30px;grid-template-columns:1fr 1fr}.rings{display:none}}
 @media(max-width:480px){.facts{grid-template-columns:1fr}}
 
 /* tools strip */
@@ -136,6 +136,13 @@ h1 em{font-style:normal;color:var(--vio2)}
 .bar i{position:absolute;inset:0 auto 0 0;width:0;background:var(--gold);border-radius:4px}
 .len{color:var(--mut);font-size:14px;font-variant-numeric:tabular-nums}
 @media(max-width:800px){.proj{grid-template-columns:1fr}}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:32px 64px;align-items:center}
+.about img{display:block;width:100%;height:auto;max-width:300px;aspect-ratio:1;border-radius:50%;object-fit:cover;border:3px solid var(--vio)}
+.about p{margin:0 0 14px;color:var(--mut);max-width:62ch;font-size:17px}
+.about .btn{margin-top:10px}
+@media(max-width:800px){.about{grid-template-columns:1fr}.about img{max-width:200px}}
 
 /* process */
 .steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:s}
@@ -212,6 +219,7 @@ footer .wrap{display:grid;gap:10px}
 <a class="logo" href="#top">Piotr Zalewski <small><span class="pl">kompozytor · sound designer</span><span class="en">composer · sound designer</span></small></a>
 <a class="l" href="#uslugi"><span class="pl">Usługi</span><span class="en">Services</span></a>
 <a class="l" href="#realizacje"><span class="pl">Realizacje</span><span class="en">Work</span></a>
+<a class="l" href="#o-mnie"><span class="pl">O mnie</span><span class="en">About</span></a>
 <a class="l" href="#proces"><span class="pl">Jak pracuję</span><span class="en">Process</span></a>
 <a class="l" href="#muzyka"><span class="pl">Muzyka</span><span class="en">Music</span></a>
 <a class="l" href="#faq">FAQ</a>
@@ -303,6 +311,21 @@ footer .wrap{display:grid;gap:10px}
 </div>
 </div></section>
 
+<section class="band" id="o-mnie"><div class="wrap about">
+<img src="piotr-zalewski.jpg" width="560" height="560" loading="lazy" alt="Piotr Zalewski">
+<div>
+<div class="eyebrow"><span class="pl">O mnie</span><span class="en">About</span></div>
+<h2><span class="pl">Cześć, tu Piotr</span><span class="en">Hi, I'm Piotr</span></h2>
+<p class="pl">Tworzę muzykę od 2010 roku. Zaczynałem od elektroniki wydawanej jako Bexx i od realizacji dźwięku na wydarzeniach. Dziś zajmuję się głównie muzyką do obrazu i dźwiękiem do gier.</p>
+<p class="pl">Ukończyłem kurs sound designu dla gier i uczę się pisania muzyki do filmu i seriali. Interesuje mnie też to, jak powstają same instrumenty, dlatego zbudowałem własny sampler, GHOST CHOP.</p>
+<p class="pl">Pracuję z domowego studia w Bydgoszczy. Piszesz i rozmawiasz bezpośrednio ze mną, od briefu do gotowych plików.</p>
+<p class="en">I have been making music since 2010. I started with electronic releases as Bexx and live event sound. Today I mostly write music for picture and make sound for games.</p>
+<p class="en">I completed a game sound design course and am studying music for film and TV. I am also interested in how instruments are made, which is why I built my own sampler, GHOST CHOP.</p>
+<p class="en">I work from my home studio in Bydgoszcz, Poland. You deal with me directly, from the brief to the final files.</p>
+<a class="btn" href="#kontakt"><span class="pl">Napisz do mnie</span><span class="en">Get in touch</span></a>
+</div>
+</div></section>
+
 <section class="band" id="proces"><div class="wrap">
 <div class="eyebrow"><span class="pl">Jak pracuję</span><span class="en">Process</span></div>
 <h2><span class="pl">Prosto, terminowo, bez zgadywania</span><span class="en">Simple, on time, no guesswork</span></h2>
@@ -316,7 +339,7 @@ footer .wrap{display:grid;gap:10px}
 <div class="deliv">
 <div><h3><span class="pl">Formaty</span><span class="en">Formats</span></h3><p><span class="pl">WAV 48 kHz / 24 bit, MP3 do odsłuchu, stemy, pętle bez przerw, pliki nazwane pod silnik gry.</span><span class="en">WAV 48 kHz / 24-bit, MP3 previews, stems, seamless loops, files named for your engine.</span></p></div>
 <div><h3><span class="pl">Prawa</span><span class="en">Rights</span></h3><p><span class="pl">Licencja do Twojego projektu albo pełna wyłączność. Wszystko spisane w prostej umowie.</span><span class="en">A licence for your project or full exclusivity. Everything in a simple written agreement.</span></p></div>
-<div><h3><span class="pl">Współpraca zdalna</span><span class="en">Remote work</span></h3><p><span class="pl">Klienci z Polski i z zagranicy. Mail, wideorozmowa, wymiana plików – jak Ci wygodnie.</span><span class="en">Clients in Poland and abroad. Email, video calls, file sharing – whatever suits you.</span></p></div>
+<div><h3><span class="pl">Współpraca zdalna</span><span class="en">Remote work</span></h3><p><span class="pl">Pracuję po polsku i angielsku, niezależnie od kraju. Mail, wideorozmowa, wymiana plików – jak Ci wygodnie.</span><span class="en">I work in English and Polish, wherever you are. Email, video calls, file sharing – whatever suits you.</span></p></div>
 </div>
 </div></section>
 
@@ -379,19 +402,19 @@ footer .wrap{display:grid;gap:10px}
 <label class="f"><span class="pl">Imię lub firma</span><span class="en">Name or company</span><input name="name" autocomplete="name" required></label>
 <label class="f"><span class="pl">E-mail do odpowiedzi</span><span class="en">Reply-to e-mail</span><input name="email" type="email" autocomplete="email" required></label>
 <label class="f"><span class="pl">Rodzaj projektu</span><span class="en">Project type</span><select name="type">
-<option value="Film / reklama">Film / reklama · Film / ad</option>
-<option value="Gra">Gra · Game</option>
-<option value="Jingiel / podcast / branding">Jingiel / podcast · Jingle / podcast</option>
-<option value="Muzyka do biblioteki">Biblioteka · Library</option>
-<option value="Inne">Inne · Other</option></select></label>
-<label class="f"><span class="pl">Termin</span><span class="en">Deadline</span><input name="deadline" placeholder="np. koniec lutego / e.g. end of February"></label>
+<option value="Film / reklama" data-pl="Film / reklama" data-en="Film / ad">Film / reklama</option>
+<option value="Gra" data-pl="Gra" data-en="Game">Gra</option>
+<option value="Jingiel / podcast / branding" data-pl="Jingiel / podcast" data-en="Jingle / podcast">Jingiel / podcast</option>
+<option value="Muzyka do biblioteki" data-pl="Biblioteka" data-en="Library">Biblioteka</option>
+<option value="Inne" data-pl="Inne" data-en="Other">Inne</option></select></label>
+<label class="f"><span class="pl">Termin</span><span class="en">Deadline</span><input name="deadline" placeholder="np. koniec lutego" data-pl="np. koniec lutego" data-en="e.g. end of February"></label>
 <label class="f full"><span class="pl">Budżet (opcjonalnie)</span><span class="en">Budget (optional)</span><select name="budget">
 <option value="">—</option>
-<option>&lt; 1 000 zł / &lt; $250</option>
-<option>1 000–3 000 zł / $250–750</option>
-<option>3 000–8 000 zł / $750–2,000</option>
-<option>&gt; 8 000 zł / &gt; $2,000</option>
-<option value="Do ustalenia">Do ustalenia · To discuss</option></select></label>
+<option value="&lt; 1 000 zł / &lt; $250" data-pl="&lt; 1 000 zł" data-en="&lt; $250">&lt; 1 000 zł</option>
+<option value="1 000–3 000 zł / $250–750" data-pl="1 000–3 000 zł" data-en="$250–750">1 000–3 000 zł</option>
+<option value="3 000–8 000 zł / $750–2,000" data-pl="3 000–8 000 zł" data-en="$750–2,000">3 000–8 000 zł</option>
+<option value="&gt; 8 000 zł / &gt; $2,000" data-pl="&gt; 8 000 zł" data-en="&gt; $2,000">&gt; 8 000 zł</option>
+<option value="Do ustalenia" data-pl="Do ustalenia" data-en="To discuss">Do ustalenia</option></select></label>
 <label class="f full"><span class="pl">Opis: co, jak długie, referencje, link do obrazu</span><span class="en">Details: what, how long, references, link to picture</span><textarea name="msg" required></textarea></label>
 <div class="full"><button class="btn solid" type="submit"><span class="pl">Wyślij brief</span><span class="en">Send brief</span></button></div>
 <p class="note" id="fnote"><span class="pl">Przycisk otworzy Twój program pocztowy z gotową wiadomością. Wolisz inaczej? Napisz bezpośrednio na bexx12@gmail.com.</span><span class="en">The button opens your e-mail app with the message ready. Prefer otherwise? Write directly to bexx12@gmail.com.</span></p>
@@ -399,8 +422,8 @@ footer .wrap{display:grid;gap:10px}
 </div></section>
 
 <footer><div class="wrap">
-<div>© 2026 Piotr Zalewski · Bydgoszcz · zalewskiaudio.pl</div>
-<div><span class="pl">Fragmenty filmów i gier w showreelach to ćwiczenia (spec work): oryginalną muzykę lub dźwięk zastąpiłem własnym. Obraz należy do jego właścicieli i służy wyłącznie prezentacji portfolio. Utwory nagrane wspólnie ze Snikiem są tak podpisane.</span><span class="en">Film and game footage in the reels is spec work: I replaced the original music or sound with my own. The picture belongs to its owners and is shown for portfolio purposes only. Tracks made with Snik are credited as such.</span></div>
+<div>© 2026 Piotr Zalewski · Bydgoszcz</div>
+<div><span class="pl">Fragmenty filmów i gier w showreelach to ćwiczenia (spec work): oryginalną muzykę lub dźwięk zastąpiłem własnym. W scenach filmowych dialogi i część efektów pochodzą z oryginału. Obraz należy do jego właścicieli i służy wyłącznie prezentacji portfolio. Utwory nagrane wspólnie ze Snikiem są tak podpisane.</span><span class="en">Film and game footage in the reels is spec work: I replaced the original music or sound with my own. In the film scenes the dialogue and some effects come from the original. The picture belongs to its owners and is shown for portfolio purposes only. Tracks made with Snik are credited as such.</span></div>
 </div></footer>
 
 <script>
@@ -408,22 +431,18 @@ footer .wrap{display:grid;gap:10px}
 const $=id=>document.getElementById(id);
 const reels={film:{src:'showreel.mp4',poster:'poster.jpg'},gry:{src:'reel-gry.mp4',poster:'poster-gry.jpg'}};
 const film=[
- {t:0,name:'AeroSonic',kind:['Reklama · rescore · 30 s','Ad · rescore · 30 s'],img:'aerosonic.jpg',txt:['Muzyka i dźwięk do spotu słuchawek: miejski rytm, deszcz, neon i mocny drop przy pokazaniu produktu.','Music and sound for a headphone spot: city rhythm, rain, neon and a hard drop on the product reveal.']},
- {t:19.5,name:'Lśnienie / The Shining',kind:['Horror · rescore · scena z korytarza','Horror · rescore · corridor scene'],art:'shine',txt:['Napięcie budowane od ciszy: niski dron, dzwonki, szkło i oddechy, z uderzeniem dokładnie w kadrze z bliźniaczkami.','Tension built from silence: low drone, bells, glass and breath, with the hit landing on the twins.']},
- {t:41.7,name:'Harry Potter',kind:['Akcja / fantasy · rescore · bitwa','Action / fantasy · rescore · battle'],art:'hp',txt:['Orkiestrowo-hybrydowa scena walki: smyczki spiccato, chóry, epicka perkusja i elektroniczne bity.','Hybrid orchestral battle cue: spiccato strings, choirs, epic percussion and electronic beats.']},
+ {t:0,name:'AeroSonic',kind:['Reklama · rescore · 30 s','Ad · rescore · 30 s'],img:'aerosonic.jpg',txt:['Muzyka do spotu słuchawek: bit w tempie biegu, deszcz i neony, napięcie przed skokiem w slow motion. Na logo bit się urywa i zostają czyste dzwonki.','Music for a headphone spot: a beat at running pace, rain and neon, tension before the slow-motion jump. On the logo the beat cuts out and only clean bells remain.']},
+ {t:19.1,name:'Lśnienie / The Shining',kind:['Horror · rescore · scena z korytarza','Horror · rescore · corridor scene'],img:'cue-lsnienie.jpg',txt:['Napięcie budowane od ciszy: niski dron, dzwonki, szkło i oddechy, z metaliczną kalimbą przy bliźniaczkach i ostrymi uderzeniami w przebitkach.','Tension built from silence: low drone, bells, glass and breath, with a metallic kalimba for the twins and harsh hits on the flash cuts.']},
+ {t:38.6,name:'Harry Potter',kind:['Akcja / fantasy · rescore · bitwa','Action / fantasy · rescore · battle'],img:'cue-hp.jpg',txt:['Pojedynek w hybrydowym, elektronicznym brzmieniu: garage’owy bit, pocięty wokal, chóry i mocne uderzenie na cięcie mieczem.','A duel scored with a hybrid electronic sound: garage beat, chopped vocal, choirs and a heavy impact on the sword strike.']},
  {t:59.4,name:'GHOST CHOP',kind:['Własny instrument · sound design','Own instrument · sound design'],img:'ghostchop.jpg',top:true,txt:['Sampler do nocnego UK garage, który zaprojektowałem: cięcie wokali, sekwencer, taśmowe chwianie, trzaski i ciemny pogłos.','A night-time UK garage sampler I designed: vocal chops, sequencer, tape wobble, crackle and dark reverb.']}
 ];
 const gry=[
  {t:4,name:'Silent Hill 2 (remake)',kind:['Gra · sound redesign · 60 s','Game · sound redesign · 60 s'],img:'sh2.jpg',txt:['Całe audio fragmentu rozgrywki zrobione od zera: kroki i foley, ambient mgły, dźwięki przedmiotów i interfejsu.','All audio for a gameplay clip rebuilt from scratch: footsteps and foley, fog ambience, item and UI sounds.']}
 ];
-const art={
- shine:'<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice"><rect width="320" height="180" fill="#2a1410"/><polygon points="60,0 260,0 190,90 130,90" fill="#5a2a1c"/><polygon points="0,0 60,0 130,90 130,180 0,180" fill="#3b1c14"/><polygon points="320,0 260,0 190,90 190,180 320,180" fill="#3b1c14"/><rect x="130" y="90" width="60" height="90" fill="#6b3524"/><rect x="146" y="56" width="10" height="28" rx="3" fill="#8fb4e8"/><rect x="164" y="56" width="10" height="28" rx="3" fill="#8fb4e8"/><circle cx="151" cy="52" r="5" fill="#e9c9a8"/><circle cx="169" cy="52" r="5" fill="#e9c9a8"/></svg>',
- hp:'<svg viewBox="0 0 320 180" preserveAspectRatio="xMidYMid slice"><rect width="320" height="180" fill="#121b1e"/><path d="M0 150 L40 120 L70 135 L110 100 L150 128 L200 95 L240 125 L280 105 L320 130 L320 180 L0 180Z" fill="#0b1113"/><path d="M120 110 L210 70" stroke="#ffcf7a" stroke-width="3"/><circle cx="210" cy="70" r="14" fill="#ffcf7a" opacity=".35"/><circle cx="210" cy="70" r="6" fill="#fff4d6"/></svg>'
-};
 const fmt=s=>{s=Math.floor(s);return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
 const L=a=>`<span class="pl">${a[0]}</span><span class="en">${a[1]}</span>`;
-const cueHtml=(list,reel)=>list.map(c=>`<div class="cue"><div class="tc">${fmt(c.t)}</div><div class="thumb">${c.img?`<img src="${c.img}" alt="${c.name}" loading="lazy" style="object-position:${c.top?'center 20%':'center'}">`:art[c.art]}</div><div><h3>${c.name}</h3><div class="kind">${L(c.kind)}</div><p>${L(c.txt)}</p></div><div class="go"><button class="btn" type="button" data-reel="${reel}" data-t="${c.t}">${L(['Zobacz w showreelu','Watch in reel'])}</button></div></div>`).join('');
-$('cues-film').innerHTML=cueHtml(film,'film');
+const cueHtml=(list,reel)=>list.map(c=>`<div class="cue"><div class="tc">${fmt(c.t)}</div><div class="thumb">${c.img?`<img src="${c.img}" alt="${c.name}" loading="lazy" style="object-position:${c.top?'center 20%':'center'}">`:''}</div><div><h3>${c.name}</h3><div class="kind">${L(c.kind)}</div><p>${L(c.txt)}</p></div><div class="go"><button class="btn" type="button" data-reel="${reel}" data-t="${c.t}">${L(['Zobacz w showreelu','Watch in reel'])}</button></div></div>`).join('');
+$('cues-film').innerHTML=cueHtml(film.slice(0,3),'film');
 $('cues-gry').innerHTML=cueHtml(gry,'gry');
 
 const v=$('v');let cur='film';
@@ -502,11 +521,13 @@ au.addEventListener('ended',()=>setBtn(ci,false));
 au.addEventListener('timeupdate',()=>{if(ci<0||!au.duration)return;document.querySelector('#b'+ci+' i').style.width=(au.currentTime/au.duration*100)+'%'});
 document.querySelectorAll('video').forEach(x=>x.addEventListener('play',()=>{au.pause();document.querySelectorAll('video').forEach(o=>{if(o!==x)o.pause()})}));
 
-const setLang=l=>{document.documentElement.lang=l;$('lpl').setAttribute('aria-pressed',l==='pl');$('len').setAttribute('aria-pressed',l==='en');try{localStorage.setItem('pz-lang',l)}catch(e){}};
+const setLang=l=>{document.documentElement.lang=l;document.title=l==='en'?'Piotr Zalewski – composer and sound designer | music for film, ads and games':'Piotr Zalewski – kompozytor i sound designer | muzyka do filmu, reklamy i gier';document.querySelectorAll('[data-pl]').forEach(o=>{if(o.tagName==='INPUT')o.placeholder=o.dataset[l];else o.textContent=o.dataset[l]});$('lpl').setAttribute('aria-pressed',l==='pl');$('len').setAttribute('aria-pressed',l==='en');try{localStorage.setItem('pz-lang',l)}catch(e){}};
 $('lpl').addEventListener('click',()=>setLang('pl'));
 $('len').addEventListener('click',()=>setLang('en'));
 let saved=null;try{saved=localStorage.getItem('pz-lang')}catch(e){}
 setLang(saved||((navigator.language||'pl').toLowerCase().startsWith('pl')?'pl':'en'));
+
+{const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);while(w.nextNode()){const n=w.currentNode;if(/^(SCRIPT|STYLE|TEXTAREA)$/.test(n.parentNode.tagName))continue;n.nodeValue=n.nodeValue.replace(/(^|[\s(\u00a0])([aiouwz]) (?=\S)/gi,'$1$2\u00a0')}}
 
 $('copy').addEventListener('click',()=>{const s=$('copied');const en=document.documentElement.lang==='en';
  try{navigator.clipboard.writeText('bexx12@gmail.com').then(()=>s.textContent=en?'Copied':'Skopiowano',()=>s.textContent=en?'Select the address above and copy it':'Zaznacz adres powyżej i skopiuj')}catch(e){s.textContent=en?'Select the address above and copy it':'Zaznacz adres powyżej i skopiuj'}});
