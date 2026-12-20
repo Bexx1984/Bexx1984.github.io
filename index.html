@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Piotr Zalewski","jobTitle":"Composer and sound designer","url":"https://bexx1984.github.io/","email":"mailto:bexx12@gmail.com","telephone":"+48884019628","address":{"@type":"PostalAddress","addressLocality":"Bydgoszcz","addressCountry":"PL"},"knowsAbout":["Film scoring","Music for advertising","Game audio","Sound design","FMOD","Production music"],"sameAs":["https://soundcloud.com/bexx12","https://bexx1.bandcamp.com","https://www.youtube.com/@bexx1774","https://github.com/Bexx1984/ghostchop"]}
+{"@context":"https://schema.org","@type":"Person","name":"Piotr Zalewski","jobTitle":"Composer and sound designer","url":"https://bexx1984.github.io/","email":"mailto:zalewskiaudio@gmail.com","telephone":"+48884019628","address":{"@type":"PostalAddress","addressLocality":"Bydgoszcz","addressCountry":"PL"},"knowsAbout":["Film scoring","Music for advertising","Game audio","Sound design","FMOD","Production music"],"sameAs":["https://soundcloud.com/bexx12","https://bexx1.bandcamp.com","https://www.youtube.com/@bexx1774","https://github.com/Bexx1984/ghostchop"]}
 </script>
 <style>
 :root{color-scheme:dark;--bg:#070a17;--bg2:#0e1430;--bg3:#141b3a;--ink:#eef0fa;--mut:#a7aed0;--line:#232b52;--vio:#9b6cff;--vio2:#b996ff;--gold:#e6b84f;--ok:#5fd6a0}
@@ -389,7 +389,7 @@ footer .wrap{display:grid;gap:10px}
 <div class="eyebrow"><span class="pl">Kontakt</span><span class="en">Contact</span></div>
 <h2><span class="pl">Porozmawiajmy o Twoim projekcie</span><span class="en">Let's talk about your project</span></h2>
 <p class="lead"><span class="pl">Napisz, czego potrzebujesz i na kiedy. Odpowiadam w ciągu doby.</span><span class="en">Tell me what you need and when. I reply within a day.</span></p>
-<div class="big"><a href="mailto:bexx12@gmail.com">bexx12@gmail.com</a></div>
+<div class="big"><a href="mailto:zalewskiaudio@gmail.com">zalewskiaudio@gmail.com</a></div>
 <div class="cp"><button class="btn" id="copy" type="button"><span class="pl">Kopiuj adres</span><span class="en">Copy address</span></button><span id="copied" class="cr" role="status"></span></div>
 <div class="big"><a href="tel:+48884019628">+48 884 019 628</a></div>
 <div class="links" style="margin-top:22px">
@@ -418,7 +418,7 @@ footer .wrap{display:grid;gap:10px}
 <option value="Do ustalenia" data-pl="Do ustalenia" data-en="To discuss">Do ustalenia</option></select></label>
 <label class="f full"><span class="pl">Opis: co, jak długie, referencje, link do obrazu</span><span class="en">Details: what, how long, references, link to picture</span><textarea name="msg" required></textarea></label>
 <div class="full"><button class="btn solid" type="submit"><span class="pl">Wyślij brief</span><span class="en">Send brief</span></button></div>
-<p class="note" id="fnote"><span class="pl">Przycisk otworzy Twój program pocztowy z gotową wiadomością. Wolisz inaczej? Napisz bezpośrednio na bexx12@gmail.com.</span><span class="en">The button opens your e-mail app with the message ready. Prefer otherwise? Write directly to bexx12@gmail.com.</span></p>
+<p class="note" id="fnote"><span class="pl">Przycisk otworzy Twój program pocztowy z gotową wiadomością. Wolisz inaczej? Napisz bezpośrednio na zalewskiaudio@gmail.com.</span><span class="en">The button opens your e-mail app with the message ready. Prefer otherwise? Write directly to zalewskiaudio@gmail.com.</span></p>
 </form>
 </div></section>
 
@@ -531,7 +531,7 @@ setLang(saved||((navigator.language||'pl').toLowerCase().startsWith('pl')?'pl':'
 {const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);while(w.nextNode()){const n=w.currentNode;if(/^(SCRIPT|STYLE|TEXTAREA)$/.test(n.parentNode.tagName))continue;n.nodeValue=n.nodeValue.replace(/(^|[\s(\u00a0])([aiouwz]) (?=\S)/gi,'$1$2\u00a0')}}
 
 $('copy').addEventListener('click',()=>{const s=$('copied');const en=document.documentElement.lang==='en';
- try{navigator.clipboard.writeText('bexx12@gmail.com').then(()=>s.textContent=en?'Copied':'Skopiowano',()=>s.textContent=en?'Select the address above and copy it':'Zaznacz adres powyżej i skopiuj')}catch(e){s.textContent=en?'Select the address above and copy it':'Zaznacz adres powyżej i skopiuj'}});
+ try{navigator.clipboard.writeText('zalewskiaudio@gmail.com').then(()=>s.textContent=en?'Copied':'Skopiowano',()=>s.textContent=en?'Select the address above and copy it':'Zaznacz adres powyżej i skopiuj')}catch(e){s.textContent=en?'Select the address above and copy it':'Zaznacz adres powyżej i skopiuj'}});
 
 $('brief').addEventListener('submit',e=>{
  e.preventDefault();const f=e.currentTarget,en=document.documentElement.lang==='en';
@@ -539,8 +539,8 @@ $('brief').addEventListener('submit',e=>{
  if(need.length){f[need[0]].focus();$('fnote').textContent=en?'Please fill in your name, e-mail and a few words about the project.':'Uzupełnij imię, e-mail i kilka słów o projekcie.';return}
  const subj=`Brief: ${f.type.value} – ${f.name.value.trim()}`;
  const body=[`${en?'Name':'Imię / firma'}: ${f.name.value.trim()}`,`E-mail: ${f.email.value.trim()}`,`${en?'Project':'Projekt'}: ${f.type.value}`,`${en?'Deadline':'Termin'}: ${f.deadline.value.trim()||'-'}`,`${en?'Budget':'Budżet'}: ${f.budget.value||'-'}`,'',f.msg.value.trim()].join('\n');
- location.href=`mailto:bexx12@gmail.com?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
- $('fnote').textContent=en?'Your e-mail app should open now. If it doesn\'t, write to bexx12@gmail.com.':'Teraz powinien otworzyć się program pocztowy. Jeśli nie – napisz na bexx12@gmail.com.';
+ location.href=`mailto:zalewskiaudio@gmail.com?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(body)}`;
+ $('fnote').textContent=en?'Your e-mail app should open now. If it doesn\'t, write to zalewskiaudio@gmail.com.':'Teraz powinien otworzyć się program pocztowy. Jeśli nie – napisz na zalewskiaudio@gmail.com.';
 });
 }
 </script>
