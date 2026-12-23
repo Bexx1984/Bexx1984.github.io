@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Ikona zalewskiaudio">
+<rect width="512" height="512" rx="113" fill="#0d6b45"/>
+<g transform="translate(35.8 108.0) scale(1.9144)"><path d="M22 32H150L42 128H150" fill="none" stroke="#f1e8d8" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="148" y="116" width="34" height="24" rx="5" fill="#0f1512"/><rect x="182" y="121" width="22" height="14" fill="#0f1512"/>
+<rect x="190" y="121" width="3" height="14" fill="#0d6b45"/><rect x="204" y="123" width="12" height="10" fill="#0f1512"/>
+<rect x="208" y="123" width="2.5" height="10" fill="#0d6b45"/><path d="M216 123h4a5 5 0 0 1 0 10h-4z" fill="#0f1512"/>
+<circle cx="22" cy="32" r="14" fill="#0f1512"/></g>
+</svg>

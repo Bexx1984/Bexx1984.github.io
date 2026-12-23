@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Piotr Zalewski – kompozytor i sound designer | muzyka do filmu, reklamy i gier</title>
-<meta name="description" content="Piotr Zalewski – kompozytor i sound designer. Muzyka do filmu i reklamy, audio do gier (SFX, muzyka adaptacyjna, FMOD), jingle i utwory do bibliotek. Showreele, odsłuch i szybka wycena.">
+<meta name="description" content="Piotr Zalewski – kompozytor i sound designer. Muzyka do filmu i reklamy, audio do gier (SFX, muzyka adaptacyjna, FMOD), obróbka podcastów, jingle i utwory do bibliotek. Showreele, odsłuch i szybka wycena.">
 <link rel="canonical" href="https://zalewskiaudio.com/">
 <meta name="theme-color" content="#080808">
 <meta property="og:type" content="website">
@@ -15,7 +15,8 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080808'/%3E%3Cpath d='M10 34 Q18 14 26 34 T42 34 T54 30' fill='none' stroke='%23efebe3' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='54' cy='30' r='4' fill='%23e8452f'/%3E%3C/svg%3E">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
@@ -48,7 +49,7 @@ h2{font-size:clamp(30px,3.8vw,44px);font-weight:600;margin-bottom:12px}
 .btn{font:600 15px Barlow;background:transparent;color:var(--ink);border:1px solid var(--vio);border-radius:999px;padding:11px 20px;min-height:46px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:background .15s,color .15s,transform .15s}
 .btn:hover,.btn:focus-visible{background:var(--vio);color:#0a0a0a;outline:none}
 .btn.solid{background:var(--gold);border-color:var(--gold);color:#0a0a0a}
-.btn.solid:hover,.btn.solid:focus-visible{background:#e8452f;border-color:#e8452f;color:#0a0a0a;transform:translateY(-1px)}
+.btn.solid:hover,.btn.solid:focus-visible{background:#128452;border-color:#128452;color:#fff;transform:translateY(-1px)}
 .btn svg{width:18px;height:18px;fill:currentColor}
 :focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
@@ -58,6 +59,7 @@ nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 86%,
 nav .wrap{display:flex;align-items:center;gap:22px;min-height:64px}
 .logo{display:flex;align-items:center;gap:10px;font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:18px;text-decoration:none;margin-right:auto;white-space:nowrap}
 .logo small{font:500 13px Barlow;color:var(--mut)}
+.logo-img{height:40px;width:auto;display:block}@media(max-width:420px){.logo-img{height:30px}}
 nav a.l{text-decoration:none;color:var(--mut);font-size:15px;padding:10px 0;white-space:nowrap}
 nav a.l:hover,nav a.l:focus-visible{color:var(--ink)}
 nav .btn{min-height:40px;padding:8px 16px;font-size:14px}
@@ -75,7 +77,7 @@ nav .btn{min-height:40px;padding:8px 16px;font-size:14px}
 @keyframes pulse{0%,100%{opacity:.3}50%{opacity:.65}}
 .top{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 56px;align-items:end;margin-bottom:28px}
 .avail{display:inline-flex;align-items:center;gap:8px;font:500 14px Barlow;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:6px 14px;margin-bottom:18px}
-.avail i{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px #e8452f33}
+.avail i{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px #2fae7433}
 h1{font-size:clamp(36px,5.4vw,62px);font-weight:700;margin-bottom:18px}
 h1 em{font-style:normal;color:var(--vio2)}
 .top p{margin:0 0 22px;color:var(--mut);font-size:18px;max-width:52ch}
@@ -222,11 +224,22 @@ label.f{display:grid;gap:6px;font-size:14px;color:var(--mut)}
 footer{padding-block:30px;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
 footer .wrap{display:grid;gap:10px}
 </style>
-<style>:root{--bg:#080808;--bg2:#131312;--bg3:#1c1b1a;--ink:#efebe3;--mut:#a5a19a;--line:#2b2a28;--vio:#efebe3;--vio2:#e8452f;--gold:#f0563f;--ok:#e8452f}h1,h2,h3,.logo{text-transform:uppercase;letter-spacing:0;font-weight:700}h1{font-size:clamp(50px,7.6vw,92px);line-height:.95}h2{font-size:clamp(38px,5vw,60px)}.card h3,.cue h3{font-size:26px}.logo{font-size:23px}.btn.solid{color:#fff;background:#d83a25;border-color:#d83a25}.btn.solid:hover{color:#fff;background:#ef4d36;border-color:#ef4d36}</style></head>
+<style>.ab{margin-top:8px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;gap:10px}
+.ab-top{display:flex;align-items:center;gap:10px}
+.ab-play{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:#0d6b45;color:#fff;display:grid;place-items:center;cursor:pointer}
+.ab-play:hover{background:#128452}.ab-play svg{width:18px;height:18px;fill:currentColor}
+.ab-sw{display:flex;flex:1;border:1px solid var(--line);border-radius:999px;padding:3px;gap:3px;background:var(--bg2)}
+.ab-sw button{flex:1;font:600 13px Barlow;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);background:none;border:0;border-radius:999px;min-height:36px;cursor:pointer;transition:background .15s,color .15s}
+.ab-sw button[aria-pressed=true]{background:var(--ink);color:#0a0a0a}
+.ab-wave{position:relative;height:56px;cursor:pointer;touch-action:none}
+.ab-wave canvas{width:100%;height:100%;display:block}
+.ab-cap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 8px;font-size:12px;color:var(--mut)}
+.ab-cap b{color:var(--ink);font-weight:600;white-space:nowrap}
+</style><style>:root{--bg:#080808;--bg2:#131312;--bg3:#1c1b1a;--ink:#efebe3;--mut:#a5a19a;--line:#2b2a28;--vio:#efebe3;--vio2:#2fae74;--gold:#3cc184;--ok:#2fae74}h1,h2,h3,.logo{text-transform:uppercase;letter-spacing:0;font-weight:700}h1{font-size:clamp(50px,7.6vw,92px);line-height:.95}h2{font-size:clamp(38px,5vw,60px)}.card h3,.cue h3{font-size:26px}.logo{font-size:23px}.btn.solid{color:#fff;background:#0d6b45;border-color:#0d6b45}.btn.solid:hover{color:#fff;background:#128452;border-color:#128452}</style></head>
 <body>
 
 <nav aria-label="Menu"><div class="wrap">
-<a class="logo" href="#top">Piotr Zalewski <small><span class="pl">kompozytor · sound designer</span><span class="en">composer · sound designer</span></small></a>
+<a class="logo" href="#top"><img src="logo.svg" alt="Zalewski Audio – Piotr Zalewski" width="183" height="40" class="logo-img"><small><span class="pl">kompozytor · sound designer</span><span class="en">composer · sound designer</span></small></a>
 <a class="l" href="#uslugi"><span class="pl">Usługi</span><span class="en">Services</span></a>
 <a class="l" href="#realizacje"><span class="pl">Realizacje</span><span class="en">Work</span></a>
 <a class="l" href="#o-mnie"><span class="pl">O mnie</span><span class="en">About</span></a>
@@ -289,10 +302,16 @@ footer .wrap{display:grid;gap:10px}
 <ul><li><span class="pl">SFX, foley, dźwięki UI</span><span class="en">SFX, foley, UI sounds</span></li><li><span class="pl">ambienty i muzyka w pętlach</span><span class="en">ambiences and looping music</span></li><li><span class="pl">projekt FMOD, nazewnictwo plików</span><span class="en">FMOD project, file naming</span></li></ul>
 <div class="who"><span class="pl">dla studiów indie i solo devów</span><span class="en">for indie studios and solo devs</span></div></div>
 <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v12"/><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></div>
-<h3><span class="pl">Jingle i branding dźwiękowy</span><span class="en">Jingles &amp; sonic branding</span></h3>
-<p><span class="pl">Krótkie formy, które zostają w głowie.</span><span class="en">Short pieces that stick.</span></p>
-<ul><li><span class="pl">intro i outro do podcastów i kanałów</span><span class="en">podcast and channel intros</span></li><li><span class="pl">logo dźwiękowe, jingle radiowe</span><span class="en">sound logos, radio jingles</span></li><li><span class="pl">udźwiękowienie reklam w sieci</span><span class="en">sound for online ads</span></li></ul>
-<div class="who"><span class="pl">dla firm, twórców, stacji</span><span class="en">for businesses, creators, stations</span></div></div>
+<h3><span class="pl">Podcasty i dźwięk dla twórców</span><span class="en">Podcasts &amp; audio for creators</span></h3>
+<p><span class="pl">Czysty, równy głos w każdym odcinku i rozpoznawalne intro.</span><span class="en">A clean, even voice in every episode and an intro people remember.</span></p>
+<ul><li><span class="pl">czyszczenie nagrań: szum, pogłos, kliki, przydźwięk</span><span class="en">cleanup: noise, room echo, clicks, hum</span></li><li><span class="pl">montaż, wycięcie wpadek, wyrównanie głosów</span><span class="en">editing, cutting mistakes, levelling voices</span></li><li><span class="pl">mastering pod Spotify, Apple i YouTube</span><span class="en">mastering for Spotify, Apple and YouTube</span></li><li><span class="pl">intro, outro, jingle, logo dźwiękowe</span><span class="en">intros, outros, jingles, sound logos</span></li></ul>
+<div class="ab" id="ab" aria-label="Przed i po obróbce">
+<div class="ab-top"><button type="button" class="ab-play" id="abPlay" aria-label="Odtwórz"><svg viewBox="0 0 24 24"><path id="abIco" d="M7 4.5v15l13-7.5z"/></svg></button>
+<div class="ab-sw" role="group"><button type="button" id="abA" aria-pressed="true"><span class="pl">Przed</span><span class="en">Before</span></button><button type="button" id="abB" aria-pressed="false"><span class="pl">Po</span><span class="en">After</span></button></div></div>
+<div class="ab-wave" id="abWave"><canvas id="abCv"></canvas></div>
+<div class="ab-cap"><span><span class="pl">Nagranie z iPhone'a, przełączaj w trakcie</span><span class="en">iPhone recording, switch while it plays</span></span><b id="abNote"><span class="pl">szum −28 dB</span><span class="en">noise −28 dB</span></b></div>
+<audio id="abSa" src="pod-przed.mp3" preload="metadata" loop></audio><audio id="abSb" src="pod-po.mp3" preload="metadata" loop></audio></div>
+<div class="who"><span class="pl">dla podcasterów, youtuberów, firm</span><span class="en">for podcasters, YouTubers, businesses</span></div></div>
 <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
 <h3><span class="pl">Muzyka do bibliotek</span><span class="en">Library music</span></h3>
 <p><span class="pl">Utwory pisane pod licencjonowanie, z kompletem wersji.</span><span class="en">Tracks written for licensing, with the full set of versions.</span></p>
@@ -389,6 +408,7 @@ footer .wrap{display:grid;gap:10px}
 <details><summary><span class="pl">Kto ma prawa do muzyki?</span><span class="en">Who owns the music?</span></summary><p><span class="pl">Do wyboru: licencja na Twój projekt (taniej) albo pełne przeniesienie praw z wyłącznością. Ustalamy to na starcie i spisujemy.</span><span class="en">Your choice: a licence for your project (cheaper) or a full buyout with exclusivity. We agree on it at the start and put it in writing.</span></p></details>
 <details><summary><span class="pl">Pracujesz z zagranicą?</span><span class="en">Do you work with clients abroad?</span></summary><p><span class="pl">Tak, zdalnie, po polsku i angielsku.</span><span class="en">Yes, remotely, in English and Polish.</span></p></details>
 <details><summary><span class="pl">Robisz też wdrożenie w grze?</span><span class="en">Do you handle implementation?</span></summary><p><span class="pl">Przygotowuję projekt FMOD i pliki nazwane pod Twój silnik, a w razie potrzeby pomagam przy integracji.</span><span class="en">I prepare an FMOD project and files named for your engine, and can help with integration if needed.</span></p></details>
+<details><summary><span class="pl">Ile kosztuje obróbka podcastu?</span><span class="en">What does podcast editing cost?</span></summary><p><span class="pl">Zależy od długości odcinka i stanu nagrania. Wyślij kilka minut surowego materiału, a odeślę próbkę po obróbce i stałą cenę za odcinek. Przy stałej współpracy jest taniej.</span><span class="en">It depends on episode length and how the raw recording sounds. Send a few minutes of raw audio and I'll return a processed sample with a fixed price per episode. Regular shows get a better rate.</span></p></details>
 </div>
 </div>
 </div></section>
@@ -414,7 +434,8 @@ footer .wrap{display:grid;gap:10px}
 <label class="f"><span class="pl">Rodzaj projektu</span><span class="en">Project type</span><select name="type">
 <option value="Film / reklama" data-pl="Film / reklama" data-en="Film / ad">Film / reklama</option>
 <option value="Gra" data-pl="Gra" data-en="Game">Gra</option>
-<option value="Jingiel / podcast / branding" data-pl="Jingiel / podcast" data-en="Jingle / podcast">Jingiel / podcast</option>
+<option value="Podcast / obróbka nagrań" data-pl="Podcast – obróbka nagrań" data-en="Podcast – audio cleanup">Podcast – obróbka nagrań</option>
+<option value="Jingiel / intro / branding" data-pl="Jingiel / intro" data-en="Jingle / intro">Jingiel / intro</option>
 <option value="Muzyka do biblioteki" data-pl="Biblioteka" data-en="Library">Biblioteka</option>
 <option value="Inne" data-pl="Inne" data-en="Other">Inne</option></select></label>
 <label class="f"><span class="pl">Termin</span><span class="en">Deadline</span><input name="deadline" placeholder="np. koniec lutego" data-pl="np. koniec lutego" data-en="e.g. end of February"></label>
@@ -553,5 +574,17 @@ $('brief').addEventListener('submit',e=>{
 });
 }
 </script>
-</body>
+<script>(()=>{const P={"przed":[0.119,0.154,0.709,0.473,0.321,0.768,0.422,0.38,0.194,0.303,0.905,0.595,0.205,0.159,0.211,0.435,0.808,0.43,0.224,0.363,0.637,0.461,0.237,0.224,0.183,0.539,0.546,0.269,0.152,0.171,0.168,0.17,0.174,0.175,0.172,0.164,0.162,0.166,0.158,0.17,0.15,0.158,0.158,0.153,0.154,0.155,0.159,0.162,0.154,0.157,0.614,0.726,0.584,0.487,0.727,0.32,0.688,0.438,0.278,0.296,0.736,0.392,0.191,0.181,0.169,0.186,0.586,0.175,0.736,0.638,0.223,0.156,0.167,0.178,0.183,0.171,0.168,0.162,0.168,0.13],"po":[0.04,0.048,0.632,0.402,0.269,0.757,0.378,0.311,0.112,0.242,0.846,0.571,0.129,0.04,0.13,0.383,0.79,0.389,0.171,0.326,0.596,0.404,0.164,0.16,0.101,0.487,0.489,0.189,0.04,0.04,0.04,0.04,0.04,0.04,0.04,0.04,0.04,0.04,0.04,0.04,0.04,0.04,0.04,0.04,0.04,0.04,0.04,0.04,0.04,0.04,0.522,0.712,0.626,0.395,0.613,0.241,0.674,0.42,0.183,0.203,0.671,0.327,0.04,0.04,0.04,0.073,0.485,0.051,0.749,0.608,0.126,0.04,0.04,0.04,0.04,0.04,0.04,0.04,0.04,0.04]};const g=i=>document.getElementById(i);const A=g('abSa'),B=g('abSb'),cv=g('abCv'),play=g('abPlay'),ico=g('abIco');if(!A)return;let cur='przed',on=false;
+const notes={przed:['szum −28 dB','noise −28 dB'],po:['szum −54 dB','noise −54 dB']};
+function draw(){const r=cv.getBoundingClientRect(),d=devicePixelRatio||1;cv.width=r.width*d;cv.height=r.height*d;const c=cv.getContext('2d');c.scale(d,d);const pk=P[cur],n=pk.length,w=r.width/n,h=r.height,t=(A.currentTime||0)/(A.duration||7);
+for(let i=0;i<n;i++){const v=Math.max(2,pk[i]*h);c.fillStyle=(i/n<t)?(cur==='po'?'#2fae74':'#efebe3'):'#3a3835';c.beginPath();c.roundRect(i*w+w*.18,(h-v)/2,w*.64,v,2);c.fill()}}
+function loop(){draw();if(on)requestAnimationFrame(loop)}
+function setMode(m){cur=m;g('abA').setAttribute('aria-pressed',m==='przed');g('abB').setAttribute('aria-pressed',m==='po');A.muted=m!=='przed';B.muted=m!=='po';const en=document.documentElement.lang==='en';g('abNote').innerHTML='<span class="pl">'+notes[m][0]+'</span><span class="en">'+notes[m][1]+'</span>';draw()}
+function start(){B.currentTime=A.currentTime;Promise.all([A.play(),B.play()]).catch(()=>{});on=true;ico.setAttribute('d','M6 4h4v16H6zM14 4h4v16h-4z');play.setAttribute('aria-label','Pauza');loop()}
+function stop(){A.pause();B.pause();on=false;ico.setAttribute('d','M7 4.5v15l13-7.5z');play.setAttribute('aria-label','Odtwórz');draw()}
+play.onclick=()=>on?stop():start();g('abA').onclick=()=>setMode('przed');g('abB').onclick=()=>setMode('po');
+setInterval(()=>{if(on&&Math.abs(A.currentTime-B.currentTime)>.04)B.currentTime=A.currentTime},500);
+g('abWave').addEventListener('pointerdown',e=>{const r=cv.getBoundingClientRect();const t=Math.min(.999,Math.max(0,(e.clientX-r.left)/r.width))*(A.duration||7);A.currentTime=B.currentTime=t;if(!on)start();else draw()});
+document.querySelectorAll('audio').forEach(x=>{if(x!==A&&x!==B)x.addEventListener('play',stop)});
+addEventListener('resize',draw);setMode('przed')})();</script></body>
 </html>
