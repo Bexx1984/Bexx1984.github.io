@@ -382,15 +382,15 @@ footer .wrap{display:grid;gap:10px}
 <section class="band" id="ghostchop"><div class="wrap">
 <div class="eyebrow"><span class="pl">Własne narzędzia</span><span class="en">Own tools</span></div>
 <h2>GHOST CHOP</h2>
-<p class="lead"><span class="pl">Mój własny instrument: dwuścieżkowy sampler do nocnego UK garage i oldschool rave, działający jako firmware na syntezatorze VIBE FM i we wtyczce VST3/AU/CLAP. Pomysł mój, wykonanie razem z Claude. Darmowy i otwarty.</span><span class="en">My own instrument: a two-track sample chopper for night-bus UK garage and oldschool rave, running as firmware on the VIBE FM synth and in its VST3/AU/CLAP plugin. My idea, built together with Claude. Free and open source.</span></p>
+<p class="lead"><span class="pl">Mój własny instrument: dwuścieżkowy sampler do nocnego UK garage i oldschool rave, działający jako firmware na syntezatorze VIBE FM i we wtyczce VST3/AU/CLAP. Pomysł mój, wykonanie razem z Claude. Darmowy i otwarty. Nowość w wersji 0.5: filtry z LFO w tempie, synteza granularna i resampling.</span><span class="en">My own instrument: a two-track sample chopper for night-bus UK garage and oldschool rave, running as firmware on the VIBE FM synth and in its VST3/AU/CLAP plugin. My idea, built together with Claude. Free and open source. New in 0.5: tempo-synced filters, granular synthesis and resampling.</span></p>
 <div class="gc">
 <div class="gcv"><video controls playsinline preload="none" poster="poster-gc.jpg"><source src="ghostchop.mp4" type="video/mp4"></video></div>
 <div>
 <ul class="feat" id="feat"></ul>
-<div class="ctas"><a class="btn" href="https://github.com/Bexx1984/ghostchop/releases/latest"><span class="pl">Pobierz najnowszą wersję</span><span class="en">Download the latest version</span></a><a class="btn" href="https://github.com/Bexx1984/ghostchop"><span class="pl">Kod (GitHub)</span><span class="en">Source (GitHub)</span></a></div>
+<div class="ctas"><a class="btn" href="ghostchop_v0.5.zip" download><span class="pl">Pobierz wersję 0.5</span><span class="en">Download version 0.5</span></a><a class="btn" href="https://github.com/Bexx1984/ghostchop"><span class="pl">Kod (GitHub)</span><span class="en">Source (GitHub)</span></a></div>
 </div>
 </div>
-<details class="more"><summary><span class="pl">Posłuchaj 15 presetów</span><span class="en">Hear all 15 presets</span></summary>
+<details class="more"><summary><span class="pl">Posłuchaj 16 presetów i ziaren</span><span class="en">Hear all 16 presets and the grains</span></summary>
 <div class="pres" id="pres"></div>
 </details>
 </div></section>
@@ -465,7 +465,7 @@ const film=[
  {t:0,name:'AeroSonic',kind:['Reklama · rescore · 30 s','Ad · rescore · 30 s'],img:'aerosonic.jpg',txt:['Muzyka do spotu słuchawek: bit w tempie biegu, deszcz i neony, napięcie przed skokiem w slow motion. Na logo bit się urywa i zostają czyste dzwonki.','Music for a headphone spot: a beat at running pace, rain and neon, tension before the slow-motion jump. On the logo the beat cuts out and only clean bells remain.']},
  {t:19.1,name:'Lśnienie / The Shining',kind:['Horror · rescore · scena z korytarza','Horror · rescore · corridor scene'],img:'cue-lsnienie.jpg',txt:['Napięcie budowane od ciszy: niski dron, dzwonki, szkło i oddechy, z metaliczną kalimbą przy bliźniaczkach i ostrymi uderzeniami w przebitkach.','Tension built from silence: low drone, bells, glass and breath, with a metallic kalimba for the twins and harsh hits on the flash cuts.']},
  {t:38.6,name:'Harry Potter',kind:['Akcja / fantasy · rescore · bitwa','Action / fantasy · rescore · battle'],img:'cue-hp.jpg',txt:['Pojedynek w hybrydowym, elektronicznym brzmieniu: garage’owy bit, pocięty wokal, chóry i mocne uderzenie na cięcie mieczem.','A duel scored with a hybrid electronic sound: garage beat, chopped vocal, choirs and a heavy impact on the sword strike.']},
- {t:59.4,name:'GHOST CHOP',kind:['Własny instrument · sound design','Own instrument · sound design'],img:'ghostchop.jpg',top:true,txt:['Sampler do nocnego UK garage, który zaprojektowałem: cięcie wokali, sekwencer, taśmowe chwianie, trzaski i ciemny pogłos.','A night-time UK garage sampler I designed: vocal chops, sequencer, tape wobble, crackle and dark reverb.']}
+ {t:59.4,name:'GHOST CHOP',kind:['Własny instrument · sound design','Own instrument · sound design'],img:'ghostchop.jpg',top:true,txt:['Sampler do nocnego UK garage, który zaprojektowałem: cięcie wokali, sekwencer, synteza granularna, resampling, taśmowe chwianie i ciemny pogłos.','A night-time UK garage sampler I designed: vocal chops, sequencer, granular synthesis, resampling, tape wobble and dark reverb.']}
 ];
 const gry=[
  {t:4,name:'Silent Hill 2 (remake)',kind:['Gra · sound redesign · 60 s','Game · sound redesign · 60 s'],img:'sh2.jpg',txt:['Całe audio fragmentu rozgrywki zrobione od zera: kroki i foley, ambient mgły, dźwięki przedmiotów i interfejsu.','All audio for a gameplay clip rebuilt from scratch: footsteps and foley, fog ambience, item and UI sounds.']}
@@ -520,14 +520,19 @@ const presets=[
  {f:'gc-roller.mp3',n:'ROLLER',d:['ósemki z ratchetami','eighths rolling into ratchets']},
  {f:'gc-rave-92.mp3',n:'RAVE 92',d:['hardcore\'owy break i molowe stabsy','hardcore break and minor stabs']},
  {f:'gc-hoover-dive.mp3',n:'HOOVER DIVE',d:['break i opadające hoovery','a break under diving hoovers']},
- {f:'gc-warehouse.mp3',n:'WAREHOUSE',d:['stabsy na offbeatach','stabs on the off-beats']}
+ {f:'gc-warehouse.mp3',n:'WAREHOUSE',d:['stabsy na offbeatach','stabs on the off-beats']},
+ {f:'gc-nokta.mp3',n:'NOKTA',d:['nowość w 0.5 · 132 BPM, f-moll, filtr oddycha co dwa takty','new in 0.5 · 132 BPM, F minor, the filter breathing every two bars']},
+ {f:'gc-grains.mp3',n:'GRAINS',d:['nowość w 0.5 · ziarna na wokalu, potem rozciągnięte w pad','new in 0.5 · grains on the vocal, then stretched into a pad']}
 ];
 const feat=[
  [['Dwie ścieżki','Two tracks'],['breaki, „duch” wokalu, akordy, rave stabsy i hoovery, cięte na 8 lub 16 kawałków','breaks, a ghost vocal, chords, rave stabs and hoovers, cut into 8 or 16 slices']],
  [['Sekwencer 16 kroków','16-step sequencer'],['strojenie, akcent, prawdopodobieństwo i ratchety, synchronizacja z DAW','tune, accent, probability and ratchets, synced to the DAW']],
  [['Nagrywanie na żywo','Live sampling'],['nagrywa wejście dokładnie przez 2 takty i od razu je tnie','records the input for exactly two bars and chops it on the grid']],
+ [['Filtry z LFO w tempie','Tempo-synced filters'],['osobny filtr na każdą ścieżkę, LFO od 1/4 do 4 taktów','a filter on each track, LFO from 1/4 to 4 bars']],
+ [['Synteza granularna','Granular synthesis'],['kawałek próbki zamienia się w chmurę ziaren: pady, chóry, zamrożone tekstury','a slice becomes a cloud of grains: pads, choirs, frozen textures']],
+ [['Resampling','Resampling'],['nagrywa własne wyjście z efektami i tnie je od nowa','records its own output with the effects and chops it again']],
  [['Brud i przestrzeń','Grit and space'],['chwianie taśmy, rozmycie, trzaski winylu, deszcz, ducking i ciemny pogłos','tape wobble, blur, vinyl crackle, rain, ducking and a dark reverb']],
- [['15 presetów','15 presets'],['plus 8 slotów użytkownika i łańcuch patternów','plus 8 user slots and a pattern chain']]
+ [['16 presetów','16 presets'],['plus 8 slotów użytkownika i łańcuch patternów','plus 8 user slots and a pattern chain']]
 ];
 $('feat').innerHTML=feat.map(f=>`<li><b>${L(f[0])}</b>: ${L(f[1])}</li>`).join('');
 const all=[...assets.map(x=>({...x,g:'a'})),...tracks.map(x=>({...x,g:'t'})),...presets.map(x=>({...x,g:'p'}))];
