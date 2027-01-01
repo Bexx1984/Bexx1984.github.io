@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pl" data-tpl="Realizacje – showreel, film, reklama, gry | Piotr Zalewski" data-ten="Work – showreel, film, ads, games | Piotr Zalewski">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Realizacje – showreel, film, reklama, gry | Piotr Zalewski</title>
+<meta name="description" content="Showreele i wybrane realizacje Piotra Zalewskiego: muzyka do scen filmowych i reklamy, redesign dźwięku gry, projekt audio w FMOD i dema stylów.">
+<link rel="canonical" href="https://zalewskiaudio.com/realizacje.html">
+<meta name="theme-color" content="#f4f0e8">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://zalewskiaudio.com/realizacje.html">
+<meta property="og:title" content="Realizacje – showreel, film, reklama, gry | Piotr Zalewski">
+<meta property="og:description" content="Showreele i wybrane realizacje Piotra Zalewskiego: muzyka do scen filmowych i reklamy, redesign dźwięku gry, projekt audio w FMOD i dema stylów.">
+<meta property="og:image" content="https://zalewskiaudio.com/og.jpg?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+
+<nav aria-label="Menu"><div class="wrap">
+<a class="logo" href="index.html"><img src="logo-jasne.svg?v=1" alt="Zalewski Audio – Piotr Zalewski" width="183" height="43" class="logo-img"><small><span class="pl">kompozytor · sound designer</span><span class="en">composer · sound designer</span></small></a>
+<a class="l" href="uslugi.html"><span class="pl">Usługi</span><span class="en">Services</span></a>
+<a class="l" href="realizacje.html" aria-current="page"><span class="pl">Realizacje</span><span class="en">Work</span></a>
+<a class="l" href="muzyka.html"><span class="pl">Muzyka</span><span class="en">Music</span></a>
+<a class="l" href="o-mnie.html"><span class="pl">O mnie</span><span class="en">About</span></a>
+<a class="l" href="kontakt.html"><span class="pl">Kontakt</span><span class="en">Contact</span></a>
+<a class="btn solid" href="kontakt.html"><span class="pl">Wycena</span><span class="en">Get a quote</span></a>
+<div class="lang" role="group" aria-label="Język / Language"><button type="button" id="lpl" aria-pressed="true">PL</button><button type="button" id="len" aria-pressed="false">EN</button></div>
+<button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<div class="mnav" id="mnav"><a href="index.html"><span class="pl">Start</span><span class="en">Home</span></a><a href="uslugi.html"><span class="pl">Usługi</span><span class="en">Services</span></a><a href="realizacje.html" aria-current="page"><span class="pl">Realizacje</span><span class="en">Work</span></a><a href="muzyka.html"><span class="pl">Muzyka</span><span class="en">Music</span></a><a href="o-mnie.html"><span class="pl">O mnie</span><span class="en">About</span></a><a href="kontakt.html"><span class="pl">Kontakt</span><span class="en">Contact</span></a><a class="btn solid" href="kontakt.html"><span class="pl">Opisz projekt – wycena w 24 h</span><span class="en">Describe your project – quote in 24 h</span></a></div>
+</div></nav>
+
+<main>
+<header class="phead"><div class="wrap">
+<div class="eyebrow"><span class="pl">Realizacje</span><span class="en">Selected work</span></div>
+<h1><span class="pl">Muzyka pod obraz i dźwięk do gier</span><span class="en">Music to picture and sound for games</span></h1>
+<p class="lead"><span class="pl">Wybrane prace: sceny filmowe, spot reklamowy, redesign dźwięku gry i projekt audio w FMOD. Kliknij fragment, żeby obejrzeć go w showreelu.</span><span class="en">Selected work: film scenes, an ad spot, a game sound redesign and an FMOD audio project. Click a piece to watch it in the reel.</span></p>
+</div></header>
+<section class="band" id="showreel"><div class="wrap" id="reel">
+<div class="tabs" role="tablist" aria-label="Showreel">
+<button class="tab" role="tab" id="t-film" aria-selected="true" type="button"><span class="pl">Showreel: film i reklama</span><span class="en">Reel: film &amp; ads</span></button>
+<button class="tab" role="tab" id="t-gry" aria-selected="false" type="button"><span class="pl">Showreel: gry</span><span class="en">Reel: games</span></button>
+</div>
+<div class="reel"><video id="v" controls playsinline preload="metadata" poster="poster.jpg"><source src="showreel.mp4" type="video/mp4"></video></div>
+<div class="chips" id="chips"></div>
+</div></section>
+
+<section class="band alt" id="film"><div class="wrap">
+<h2><span class="pl">Film i reklama</span><span class="en">Film &amp; advertising</span></h2>
+<p class="lead"><span class="pl">Muzyka pisana pod obraz: od 30-sekundowego spotu po scenę walki. Kliknij, żeby obejrzeć dany fragment w showreelu.</span><span class="en">Music written to picture, from a 30-second spot to a battle scene. Click to jump to the moment in the reel.</span></p>
+<div id="cues-film"></div>
+
+</div></section>
+
+<section class="band" id="gry"><div class="wrap">
+<h2 class="h2sub"><span class="pl">Audio do gier</span><span class="en">Game audio</span></h2>
+<p class="lead"><span class="pl">Sound design, ambienty i muzyka do gier, przygotowane do wdrożenia w FMOD.</span><span class="en">Sound design, ambiences and music for games, built for implementation in FMOD.</span></p>
+<div id="cues-gry"></div>
+<div class="proj">
+<div>
+<div class="tags"><span class="tag">FMOD</span><span class="tag">psychological horror</span><span class="tag">SFX · AMB · MUS</span></div>
+<h3><span class="pl">Symulator ludzkiego mózgu</span><span class="en">Human Brain Simulator</span></h3>
+<p><span class="pl">Koncept audio do psychologicznego horroru, w którym gracz porusza się po wnętrzu własnych myśli. Przygotowałem dokument projektowy, zestaw dźwięków (szepty, bicie serca, narastający lęk, echa myśli), ambienty i motyw muzyczny, a całość ułożyłem w projekcie FMOD.</span><span class="en">Audio concept for a psychological horror game set inside the player's own mind. I wrote the audio design document, created the sounds (whispers, heartbeat, building dread, echoing thoughts), ambiences and a musical theme, and organised everything in an FMOD project.</span></p>
+<p class="cr"><span class="pl">Posłuchaj pojedynczych assetów z projektu.</span><span class="en">Listen to individual assets from the project.</span></p>
+</div>
+<div class="list" id="assets"></div>
+</div>
+
+</div></section>
+
+<section class="band alt" id="dema"><div class="wrap">
+<h2><span class="pl">Dema stylów</span><span class="en">Style demos</span></h2>
+<p class="lead"><span class="pl">Krótki przykład muzyki do gry: mroczny, leśny ambient zrobiony jako pętla, zmontowany w rytm, z moim logo dźwiękowym na końcu. Kolejne style są w przygotowaniu.</span><span class="en">A short example of game music: a dark forest ambience built as a seamless loop, edited to the beat and ending with my sonic logo. More styles are on the way.</span></p>
+<div class="demo one"><div class="vid"><video controls playsinline preload="none" poster="poster-demo-4a.jpg"><source src="demo-4a.mp4" type="video/mp4"></video></div><div class="txt"><div class="tags"><span class="tag"><span class="pl">Gry</span><span class="en">Games</span></span><span class="tag"><span class="pl">Ambient · pętla</span><span class="en">Ambient · loop</span></span><span class="tag">70 BPM</span></div><h4>Hollow Woods <span class="pl">· Ambient do gry</span><span class="en">· Game ambience</span></h4><p><span class="pl">Mroczny, leśny ambient zrobiony jako pętla do gry, filmu albo instalacji.</span><span class="en">A dark forest ambience built as a seamless loop for games, film or installations.</span></p></div></div>
+<p class="cr" style="margin-top:18px"><span class="pl">Muzyka, miks i montaż: Piotr Zalewski. Ujęcia: Mixkit (licencja Mixkit).</span><span class="en">Music, mix and edit: Piotr Zalewski. Footage: Mixkit (Mixkit License).</span></p>
+</div></section>
+
+<section class="band ctab"><div class="wrap"><div class="ctaband"><div><h2><span class="pl">Masz projekt?</span><span class="en">Got a project?</span></h2><p><span class="pl">Napisz, czego potrzebujesz i na kiedy. Odpowiadam w ciągu doby, ze stałą wyceną.</span><span class="en">Tell me what you need and when. I reply within a day with a fixed quote.</span></p></div><a class="btn" href="kontakt.html"><span class="pl">Opisz projekt</span><span class="en">Describe your project</span></a></div></div></section>
+
+</main>
+
+<footer><div class="wrap">
+<img src="logo-3d.svg" alt="Zalewski Audio" width="235" height="70" loading="lazy" style="display:block">
+<div class="fnav"><a href="index.html"><span class="pl">Start</span><span class="en">Home</span></a><a href="uslugi.html"><span class="pl">Usługi</span><span class="en">Services</span></a><a href="realizacje.html"><span class="pl">Realizacje</span><span class="en">Work</span></a><a href="muzyka.html"><span class="pl">Muzyka</span><span class="en">Music</span></a><a href="o-mnie.html"><span class="pl">O mnie</span><span class="en">About</span></a><a href="kontakt.html"><span class="pl">Kontakt</span><span class="en">Contact</span></a></div>
+<div><a href="mailto:zalewskiaudio@gmail.com">zalewskiaudio@gmail.com</a> · <a href="tel:+48884019628">+48 884 019 628</a> · <a href="https://soundcloud.com/bexx12">SoundCloud</a> · <a href="https://bexx1.bandcamp.com">Bandcamp</a> · <a href="https://www.youtube.com/@bexx1774">YouTube</a></div>
+<div class="legal"><span class="pl">Fragmenty filmów i gier w showreelach to ćwiczenia (spec work): oryginalną muzykę lub dźwięk zastąpiłem własnym. W scenach filmowych dialogi i część efektów pochodzą z oryginału. Obraz należy do jego właścicieli i służy wyłącznie prezentacji portfolio. Utwory nagrane wspólnie ze Snikiem są tak podpisane.</span><span class="en">Film and game footage in the reels is spec work: I replaced the original music or sound with my own. In the film scenes the dialogue and some effects come from the original. The picture belongs to its owners and is shown for portfolio purposes only. Tracks made with Snik are credited as such.</span></div>
+<div>© 2027 Piotr Zalewski · Bydgoszcz · zalewskiaudio.com</div>
+</div></footer>
+<script src="site.js?v=1"></script>
+</body>
+</html>

@@ -2,31 +2,31 @@
 
 > Kompozytor i sound designer z Bydgoszczy. Muzyka do filmu i reklamy, audio do gier, obróbka podcastów, jingle i utwory do bibliotek muzyki. Praca zdalna, po polsku i angielsku. / Composer and sound designer based in Bydgoszcz, Poland: music for film and ads, game audio, podcast editing, jingles and library music. Remote, in Polish and English.
 
-Strona ma jeden adres i dwie wersje językowe (PL/EN) przełączane na miejscu.
+Strona ma kilka podstron (Start, Usługi, Realizacje, Muzyka, O mnie, Kontakt) i dwie wersje językowe (PL/EN) przełączane na miejscu.
 
 ## Usługi
 
-- [Film i reklama](https://zalewskiaudio.com/#uslugi): Muzyka zsynchronizowana z montażem, od 15-sekundowego spotu po krótki metraż. Zakres: spotting i motywy; miks pod lektora i dialog; wersje 60, 30, 15 s.
-- [Audio do gier](https://zalewskiaudio.com/#uslugi): Dźwięk i muzyka od dokumentu projektowego po pliki gotowe do wdrożenia. Zakres: SFX, foley, dźwięki UI; ambienty i muzyka w pętlach; projekt FMOD, nazewnictwo plików.
-- [Podcasty i dźwięk dla twórców](https://zalewskiaudio.com/#uslugi): Czysty, równy głos w każdym odcinku i rozpoznawalne intro. Zakres: czyszczenie nagrań: szum, pogłos, kliki, przydźwięk; montaż, wycięcie wpadek, wyrównanie głosów; mastering pod Spotify, Apple i YouTube; intro, outro, jingle, logo dźwiękowe.
-- [Muzyka do bibliotek](https://zalewskiaudio.com/#uslugi): Utwory pisane pod licencjonowanie, z kompletem wersji. Zakres: pełna wersja i underscore; skróty 60/30/15 s, stemy; elektronika, cinematic, ambient.
+- [Film i reklama](https://zalewskiaudio.com/uslugi.html): Muzyka zsynchronizowana z montażem, od 15-sekundowego spotu po krótki metraż. Zakres: spotting i motywy; miks pod lektora i dialog; wersje 60, 30, 15 s.
+- [Audio do gier](https://zalewskiaudio.com/uslugi.html): Dźwięk i muzyka od dokumentu projektowego po pliki gotowe do wdrożenia. Zakres: SFX, foley, dźwięki UI; ambienty i muzyka w pętlach; projekt FMOD, nazewnictwo plików.
+- [Podcasty i dźwięk dla twórców](https://zalewskiaudio.com/uslugi.html): Czysty, równy głos w każdym odcinku i rozpoznawalne intro. Zakres: czyszczenie nagrań: szum, pogłos, kliki, przydźwięk; montaż, wycięcie wpadek, wyrównanie głosów; mastering pod Spotify, Apple i YouTube; intro, outro, jingle, logo dźwiękowe.
+- [Muzyka do bibliotek](https://zalewskiaudio.com/uslugi.html): Utwory pisane pod licencjonowanie, z kompletem wersji. Zakres: pełna wersja i underscore; skróty 60/30/15 s, stemy; elektronika, cinematic, ambient.
 
 ## Najważniejsze sekcje
 
-- [Realizacje](https://zalewskiaudio.com/#realizacje): muzyka pod obraz i audio do gier, z showreelami
-- [Dema stylów](https://zalewskiaudio.com/#dema): montaż z muzyką: mroczny ambient do gry w pętli (Hollow Woods)
-- [O mnie](https://zalewskiaudio.com/#o-mnie): doświadczenie i szkolenia
-- [Jak pracuję](https://zalewskiaudio.com/#proces): etapy, formaty plików i prawa
-- [Muzyka](https://zalewskiaudio.com/#muzyka): fragmenty utworów wydawanych jako Bexx
-- [GHOST CHOP](https://zalewskiaudio.com/#ghostchop): własny, darmowy sampler
-- [FAQ](https://zalewskiaudio.com/#faq): wycena, terminy, prawa do muzyki
+- [Realizacje](https://zalewskiaudio.com/realizacje.html): muzyka pod obraz i audio do gier, z showreelami
+- [Dema stylów](https://zalewskiaudio.com/realizacje.html#dema): montaż z muzyką: mroczny ambient do gry w pętli (Hollow Woods)
+- [O mnie](https://zalewskiaudio.com/o-mnie.html): doświadczenie i szkolenia
+- [Jak pracuję](https://zalewskiaudio.com/uslugi.html#proces): etapy, formaty plików i prawa
+- [Muzyka](https://zalewskiaudio.com/muzyka.html): fragmenty utworów wydawanych jako Bexx
+- [GHOST CHOP](https://zalewskiaudio.com/muzyka.html#ghostchop): własny, darmowy sampler
+- [FAQ](https://zalewskiaudio.com/uslugi.html#faq): wycena, terminy, prawa do muzyki
 
 ## Kontakt
 
 - E-mail: zalewskiaudio@gmail.com
 - Telefon: +48 884 019 628
 - Lokalizacja: Bydgoszcz, Polska
-- [Formularz briefu](https://zalewskiaudio.com/#kontakt)
+- [Formularz briefu](https://zalewskiaudio.com/kontakt.html)
 
 ## Profile
 

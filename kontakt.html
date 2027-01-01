@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pl" data-tpl="Kontakt i wycena | Piotr Zalewski – muzyka i dźwięk" data-ten="Contact and quote | Piotr Zalewski – music and sound">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kontakt i wycena | Piotr Zalewski – muzyka i dźwięk</title>
+<meta name="description" content="Kontakt z Piotrem Zalewskim: zalewskiaudio@gmail.com, +48 884 019 628. Krótki brief i stała wycena w ciągu doby.">
+<link rel="canonical" href="https://zalewskiaudio.com/kontakt.html">
+<meta name="theme-color" content="#f4f0e8">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://zalewskiaudio.com/kontakt.html">
+<meta property="og:title" content="Kontakt i wycena | Piotr Zalewski – muzyka i dźwięk">
+<meta property="og:description" content="Kontakt z Piotrem Zalewskim: zalewskiaudio@gmail.com, +48 884 019 628. Krótki brief i stała wycena w ciągu doby.">
+<meta property="og:image" content="https://zalewskiaudio.com/og.jpg?v=3">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+
+<nav aria-label="Menu"><div class="wrap">
+<a class="logo" href="index.html"><img src="logo-jasne.svg?v=1" alt="Zalewski Audio – Piotr Zalewski" width="183" height="43" class="logo-img"><small><span class="pl">kompozytor · sound designer</span><span class="en">composer · sound designer</span></small></a>
+<a class="l" href="uslugi.html"><span class="pl">Usługi</span><span class="en">Services</span></a>
+<a class="l" href="realizacje.html"><span class="pl">Realizacje</span><span class="en">Work</span></a>
+<a class="l" href="muzyka.html"><span class="pl">Muzyka</span><span class="en">Music</span></a>
+<a class="l" href="o-mnie.html"><span class="pl">O mnie</span><span class="en">About</span></a>
+<a class="l" href="kontakt.html" aria-current="page"><span class="pl">Kontakt</span><span class="en">Contact</span></a>
+<a class="btn solid" href="kontakt.html"><span class="pl">Wycena</span><span class="en">Get a quote</span></a>
+<div class="lang" role="group" aria-label="Język / Language"><button type="button" id="lpl" aria-pressed="true">PL</button><button type="button" id="len" aria-pressed="false">EN</button></div>
+<button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<div class="mnav" id="mnav"><a href="index.html"><span class="pl">Start</span><span class="en">Home</span></a><a href="uslugi.html"><span class="pl">Usługi</span><span class="en">Services</span></a><a href="realizacje.html"><span class="pl">Realizacje</span><span class="en">Work</span></a><a href="muzyka.html"><span class="pl">Muzyka</span><span class="en">Music</span></a><a href="o-mnie.html"><span class="pl">O mnie</span><span class="en">About</span></a><a href="kontakt.html" aria-current="page"><span class="pl">Kontakt</span><span class="en">Contact</span></a><a class="btn solid" href="kontakt.html"><span class="pl">Opisz projekt – wycena w 24 h</span><span class="en">Describe your project – quote in 24 h</span></a></div>
+</div></nav>
+
+<main>
+<header class="phead"><div class="wrap">
+<div class="eyebrow"><span class="pl">Kontakt</span><span class="en">Contact</span></div>
+<h1><span class="pl">Porozmawiajmy o Twoim projekcie</span><span class="en">Let's talk about your project</span></h1>
+<p class="lead"><span class="pl">Napisz, czego potrzebujesz i na kiedy. Odpowiadam w ciągu doby.</span><span class="en">Tell me what you need and when. I reply within a day.</span></p>
+</div></header>
+<section class="band" id="kontakt"><div class="wrap contact">
+<div>
+<div class="big"><a href="mailto:zalewskiaudio@gmail.com">zalewskiaudio@gmail.com</a></div>
+<div class="cp"><button class="btn" id="copy" type="button"><span class="pl">Kopiuj adres</span><span class="en">Copy address</span></button><span id="copied" class="cr" role="status"></span></div>
+<div class="big"><a href="tel:+48884019628">+48 884 019 628</a></div>
+<div class="links" style="margin-top:22px">
+<a href="https://soundcloud.com/bexx12">SoundCloud <span>soundcloud.com/bexx12</span></a>
+<a href="https://bexx1.bandcamp.com">Bandcamp <span>bexx1.bandcamp.com</span></a>
+<a href="https://www.youtube.com/@bexx1774">YouTube <span>youtube.com/@bexx1774</span></a>
+</div>
+</div>
+<form class="brief" id="brief" novalidate>
+<h3><span class="pl">Szybki brief</span><span class="en">Quick brief</span></h3>
+<label class="f"><span class="pl">Imię lub firma</span><span class="en">Name or company</span><input name="name" autocomplete="name" required></label>
+<label class="f"><span class="pl">E-mail do odpowiedzi</span><span class="en">Reply-to e-mail</span><input name="email" type="email" autocomplete="email" required></label>
+<label class="f"><span class="pl">Rodzaj projektu</span><span class="en">Project type</span><select name="type">
+<option value="Film / reklama" data-pl="Film / reklama" data-en="Film / ad">Film / reklama</option>
+<option value="Gra" data-pl="Gra" data-en="Game">Gra</option>
+<option value="Podcast / obróbka nagrań" data-pl="Podcast – obróbka nagrań" data-en="Podcast – audio cleanup">Podcast – obróbka nagrań</option>
+<option value="Jingiel / intro / branding" data-pl="Jingiel / intro" data-en="Jingle / intro">Jingiel / intro</option>
+<option value="Muzyka do biblioteki" data-pl="Biblioteka" data-en="Library">Biblioteka</option>
+<option value="Inne" data-pl="Inne" data-en="Other">Inne</option></select></label>
+<label class="f"><span class="pl">Termin</span><span class="en">Deadline</span><input name="deadline" placeholder="np. koniec lutego" data-pl="np. koniec lutego" data-en="e.g. end of February"></label>
+<label class="f full"><span class="pl">Budżet (opcjonalnie)</span><span class="en">Budget (optional)</span><select name="budget">
+<option value="">—</option>
+<option value="&lt; 1 000 zł / &lt; $250" data-pl="&lt; 1 000 zł" data-en="&lt; $250">&lt; 1 000 zł</option>
+<option value="1 000–3 000 zł / $250–750" data-pl="1 000–3 000 zł" data-en="$250–750">1 000–3 000 zł</option>
+<option value="3 000–8 000 zł / $750–2,000" data-pl="3 000–8 000 zł" data-en="$750–2,000">3 000–8 000 zł</option>
+<option value="&gt; 8 000 zł / &gt; $2,000" data-pl="&gt; 8 000 zł" data-en="&gt; $2,000">&gt; 8 000 zł</option>
+<option value="Do ustalenia" data-pl="Do ustalenia" data-en="To discuss">Do ustalenia</option></select></label>
+<label class="f full"><span class="pl">Opis: co, jak długie, referencje, link do obrazu</span><span class="en">Details: what, how long, references, link to picture</span><textarea name="msg" required></textarea></label>
+<div class="full"><button class="btn solid" type="submit"><span class="pl">Wyślij brief</span><span class="en">Send brief</span></button></div>
+<p class="note" id="fnote"><span class="pl">Przycisk otworzy Twój program pocztowy z gotową wiadomością. Wolisz inaczej? Napisz bezpośrednio na zalewskiaudio@gmail.com.</span><span class="en">The button opens your e-mail app with the message ready. Prefer otherwise? Write directly to zalewskiaudio@gmail.com.</span></p>
+</form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<img src="logo-3d.svg" alt="Zalewski Audio" width="235" height="70" loading="lazy" style="display:block">
+<div class="fnav"><a href="index.html"><span class="pl">Start</span><span class="en">Home</span></a><a href="uslugi.html"><span class="pl">Usługi</span><span class="en">Services</span></a><a href="realizacje.html"><span class="pl">Realizacje</span><span class="en">Work</span></a><a href="muzyka.html"><span class="pl">Muzyka</span><span class="en">Music</span></a><a href="o-mnie.html"><span class="pl">O mnie</span><span class="en">About</span></a><a href="kontakt.html"><span class="pl">Kontakt</span><span class="en">Contact</span></a></div>
+<div><a href="mailto:zalewskiaudio@gmail.com">zalewskiaudio@gmail.com</a> · <a href="tel:+48884019628">+48 884 019 628</a> · <a href="https://soundcloud.com/bexx12">SoundCloud</a> · <a href="https://bexx1.bandcamp.com">Bandcamp</a> · <a href="https://www.youtube.com/@bexx1774">YouTube</a></div>
+<div class="legal"><span class="pl">Fragmenty filmów i gier w showreelach to ćwiczenia (spec work): oryginalną muzykę lub dźwięk zastąpiłem własnym. W scenach filmowych dialogi i część efektów pochodzą z oryginału. Obraz należy do jego właścicieli i służy wyłącznie prezentacji portfolio. Utwory nagrane wspólnie ze Snikiem są tak podpisane.</span><span class="en">Film and game footage in the reels is spec work: I replaced the original music or sound with my own. In the film scenes the dialogue and some effects come from the original. The picture belongs to its owners and is shown for portfolio purposes only. Tracks made with Snik are credited as such.</span></div>
+<div>© 2027 Piotr Zalewski · Bydgoszcz · zalewskiaudio.com</div>
+</div></footer>
+<script src="site.js?v=1"></script>
+</body>
+</html>
