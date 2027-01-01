@@ -37,7 +37,7 @@ css_over = css_over[:css_over.index('</style>')]
 
 LIGHT = r"""
 /* ===== jasny motyw 2027 ===== */
-:root{color-scheme:light;--bg:#f4f0e8;--bg2:#fbf9f4;--bg3:#ebe5d9;--ink:#1b1a17;--mut:#5b574f;--line:#dcd5c8;--vio:#1b1a17;--vio2:#0d6b45;--gold:#0d6b45;--ok:#2fae74;--on:#fbf9f4;--green:#0d6b45;--green2:#128452;--dark:#161513}
+:root{color-scheme:light;--bg:#ece6db;--bg2:#f5f1ea;--bg3:#e2dbce;--ink:#1b1a17;--mut:#57534b;--line:#d3cbbd;--vio:#1b1a17;--vio2:#0d6b45;--gold:#0d6b45;--ok:#2fae74;--on:#fbf9f4;--green:#0d6b45;--green2:#128452;--dark:#161513}
 body{background:var(--bg);color:var(--ink);font-size:17px;line-height:1.65}
 ::selection{background:#0d6b4533}
 .band{border-top:0;padding-block:clamp(56px,8vw,112px)}
@@ -67,7 +67,7 @@ nav a.l[aria-current=page]::after{content:"";position:absolute;left:0;right:0;bo
  nav > .wrap > .btn.solid{display:none}
 }
 @media(max-width:420px){nav .wrap{gap:8px}.menu-btn{width:40px;height:40px}}
-.hero{background:radial-gradient(ellipse 80% 70% at 70% 0%,#fff9ee,transparent 60%),linear-gradient(180deg,var(--bg),var(--bg3));padding-block:clamp(40px,6vw,84px) clamp(48px,6vw,88px)}
+.hero{background:linear-gradient(180deg,var(--bg),var(--bg3));padding-block:clamp(40px,6vw,84px) clamp(48px,6vw,88px)}
 .rings g{stroke:var(--green)}
 .avail{background:var(--bg2);color:var(--ink)}
 .avail i{box-shadow:0 0 0 4px #2fae7433}
@@ -103,7 +103,7 @@ footer .fnav a{text-decoration:none;font-weight:500}
 footer .fnav a:hover{color:#3cc184}
 footer .legal{font-size:13px;max-width:100ch}
 /* nagłówek podstrony */
-.phead{padding-block:clamp(48px,7vw,96px) clamp(24px,3vw,40px);background:radial-gradient(ellipse 80% 90% at 85% 0%,#fff9ee,transparent 60%),linear-gradient(180deg,var(--bg),var(--bg))}
+.phead{padding-block:clamp(48px,7vw,96px) clamp(24px,3vw,40px);background:var(--bg)}
 .phead h1{font-size:clamp(44px,6.4vw,80px);line-height:.98;margin-bottom:18px;max-width:18ch}
 .phead .lead{font-size:19px;margin-bottom:0}
 .phead + .band{padding-top:clamp(24px,3vw,40px)}
@@ -206,7 +206,7 @@ def nav(cur):
         for f, pl, en in PAGES)
     return (
         '<nav aria-label="Menu"><div class="wrap">\n'
-        '<a class="logo" href="index.html"><img src="logo-jasne.svg?v=1" alt="Zalewski Audio – Piotr Zalewski" width="183" height="43" class="logo-img">'
+        '<a class="logo" href="index.html"><img src="logo-jasne.svg?v=2" alt="Zalewski Audio – Piotr Zalewski" width="183" height="43" class="logo-img">'
         f'<small>{L("kompozytor · sound designer", "composer · sound designer")}</small></a>\n'
         + items +
         f'<a class="btn solid" href="kontakt.html">{L("Wycena", "Get a quote")}</a>\n'
@@ -256,14 +256,14 @@ def page(fname, title_pl, title_en, desc, body, ld_obj=None, extra_head=''):
         f'<html lang="pl" data-tpl="{title_pl}" data-ten="{title_en}">\n<head>\n<meta charset="utf-8">\n'
         '<meta name="viewport" content="width=device-width,initial-scale=1">\n'
         f'<title>{title_pl}</title>\n<meta name="description" content="{desc}">\n'
-        f'<link rel="canonical" href="{url}">\n<meta name="theme-color" content="#f4f0e8">\n'
+        f'<link rel="canonical" href="{url}">\n<meta name="theme-color" content="#ece6db">\n'
         f'<meta property="og:type" content="website">\n<meta property="og:url" content="{url}">\n'
         f'<meta property="og:title" content="{title_pl}">\n<meta property="og:description" content="{desc}">\n'
         '<meta property="og:image" content="https://zalewskiaudio.com/og.jpg?v=3">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
         '<meta name="twitter:card" content="summary_large_image">\n'
         '<link rel="icon" href="favicon.svg" type="image/svg+xml">\n<link rel="apple-touch-icon" href="apple-touch-icon.png">\n'
         + HEAD_FONTS + extra_head +
-        '<link rel="stylesheet" href="style.css?v=1">\n'
+        '<link rel="stylesheet" href="style.css?v=2">\n'
         + (f'<script type="application/ld+json">\n{json.dumps(ld_obj, ensure_ascii=False, indent=1)}\n</script>\n' if ld_obj else '')
         + '</head>\n<body>\n\n')
     html = head + nav(fname) + '\n<main>\n' + body + '\n</main>\n\n' + footer() + '<script src="site.js?v=1"></script>\n</body>\n</html>\n'
@@ -382,7 +382,7 @@ kv = (
     '<li><b>FL Studio</b> – DAW</li><li><b>FMOD</b> – audio do gier / game audio middleware</li>'
     f'<li><b>Elektron</b> – {L("syntezatory", "synths")}</li><li><b>Neumann NDH 30 · Kali IN-5</b> – {L("odsłuch", "monitoring")}</li></ul></div>\n'
     '</div>\n</div></section>\n')
-ab_css = '<style>.phead-like{background:radial-gradient(ellipse 80% 90% at 85% 0%,#fff9ee,transparent 60%)}.abh1{font-size:clamp(44px,6vw,76px);line-height:.98;margin-bottom:18px}</style>\n'
+ab_css = '<style>.phead-like{background:var(--bg)}.abh1{font-size:clamp(44px,6vw,76px);line-height:.98;margin-bottom:18px}</style>\n'
 omnie_body = ab + '\n\n' + kv + CTA_DEFAULT
 page('o-mnie.html', 'O mnie – Piotr Zalewski, kompozytor i sound designer z Bydgoszczy',
      'About – Piotr Zalewski, composer and sound designer from Poland',
