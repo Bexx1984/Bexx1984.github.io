@@ -138,6 +138,9 @@ footer .legal{font-size:13px;max-width:100ch}
 @media(max-width:760px){.kv{grid-template-columns:1fr}}
 .contact .big a:hover{color:var(--green)}
 .band.ctab{padding-block:clamp(8px,2vw,24px) clamp(56px,7vw,96px)}
+.logo-img{height:52px}nav .wrap{min-height:84px}html{scroll-padding-top:96px}
+@media(max-width:980px){.logo-img{height:44px}nav .wrap{min-height:72px}}
+@media(max-width:420px){.logo-img{height:38px}}
 .band.alt + .band.ctab,.band.ctab:first-child{padding-top:clamp(48px,6vw,80px)}
 nav a.l{font-size:16px}
 """
@@ -263,7 +266,7 @@ def page(fname, title_pl, title_en, desc, body, ld_obj=None, extra_head=''):
         '<meta name="twitter:card" content="summary_large_image">\n'
         '<link rel="icon" href="favicon.svg" type="image/svg+xml">\n<link rel="apple-touch-icon" href="apple-touch-icon.png">\n'
         + HEAD_FONTS + extra_head +
-        '<link rel="stylesheet" href="style.css?v=2">\n'
+        '<link rel="stylesheet" href="style.css?v=3">\n'
         + (f'<script type="application/ld+json">\n{json.dumps(ld_obj, ensure_ascii=False, indent=1)}\n</script>\n' if ld_obj else '')
         + '</head>\n<body>\n\n')
     html = head + nav(fname) + '\n<main>\n' + body + '\n</main>\n\n' + footer() + '<script src="site.js?v=1"></script>\n</body>\n</html>\n'
